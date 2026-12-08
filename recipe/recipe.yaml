@@ -38,7 +38,7 @@ requirements:
     - automake
     - libtool
     - make
-    - pkg-config
+    - pkgconf
   host:
     - libconfig
     - libfuse >=3
