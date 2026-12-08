@@ -1,0 +1,10 @@
+--- a/src/memory.c	2026-12-08 13:31:54.504956922 +0000
++++ b/src/memory.c	2026-12-08 13:31:54.519462616 +0000
+@@ -256,6 +256,7 @@
+ }
+ #else
+ /* No kernel user API support for COF queries */
++bool get_copy_on_fork(void);
+ bool get_copy_on_fork(void)
+ {
+ 	cof_support = 0;

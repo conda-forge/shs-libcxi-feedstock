@@ -2,6 +2,8 @@
 
 set -ex
 
+export CFLAGS="${CFLAGS} -D_GNU_SOURCE="
+
 sed -i "s|../cassini-headers/install/share/cassini-headers/csr_defs.json|${PREFIX}/share/cassini-headers/csr_defs.json|g" utils/cxi_dump_csrs.py
 
 autoreconf -ivf
