@@ -19,6 +19,7 @@ source:
       - fix-fuse3-rh.patch
       - fix-i2c-ioctl.patch
       - fix-copy-on-fork-prototype.patch
+      - fix-heatsink-uninitialized.patch
 
 build:
   number: 0
@@ -26,7 +27,6 @@ build:
   skip:
     - win
     - osx
-    - target_platform == 'linux-aarch64'
 
 requirements:
   run_exports:

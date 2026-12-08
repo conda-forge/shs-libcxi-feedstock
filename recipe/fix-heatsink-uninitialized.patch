@@ -1,0 +1,12 @@
+--- a/utils/heatsink_check.c	2026-12-08 18:26:04.178998531 +0000
++++ b/utils/heatsink_check.c	2026-12-08 18:26:04.192856337 +0000
+@@ -1059,7 +1059,8 @@
+ 	long double bw;
+ 	long double bw_sum;
+ 	int bw_count;
+-	struct sensor_readings latest;
++	struct sensor_readings latest = { .qsfp_int_temp = QSFP_INT_NA,
++					  .osfp_int_temp = OSFP_INT_NA };
+ 	struct sensor_readings max = { .qsfp_vr_temp = QSFP_VR_MIN,
+ 				       .qsfp_int_temp = QSFP_INT_NA };
+ 
