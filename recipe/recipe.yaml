@@ -26,6 +26,7 @@ build:
   skip:
     - win
     - osx
+    - target_platform == 'linux-aarch64'
 
 requirements:
   run_exports:
