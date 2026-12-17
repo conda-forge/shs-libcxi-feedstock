@@ -41,7 +41,7 @@ requirements:
     - pkgconf
   host:
     - libconfig
-    - libfuse >=3
+    - libfuse3
     - libnl
     - libnuma
     - libsystemd0
