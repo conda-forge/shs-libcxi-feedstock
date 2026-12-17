@@ -20,6 +20,7 @@ source:
       - fix-i2c-ioctl.patch
       - fix-copy-on-fork-prototype.patch
       - fix-heatsink-uninitialized.patch
+      - fix-riscv-get-cycles.patch
 
 build:
   number: 1
