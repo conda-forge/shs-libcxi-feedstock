@@ -20,9 +20,10 @@ source:
       - fix-i2c-ioctl.patch
       - fix-copy-on-fork-prototype.patch
       - fix-heatsink-uninitialized.patch
+      - fix-riscv-get-cycles.patch
 
 build:
-  number: 0
+  number: 1
   script: build.sh
   skip:
     - win
@@ -41,7 +42,7 @@ requirements:
     - pkgconf
   host:
     - libconfig
-    - libfuse >=3
+    - libfuse3
     - libnl
     - libnuma
     - libsystemd0
